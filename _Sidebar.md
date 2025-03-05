@@ -1,4 +1,7 @@
 * [[Common]]
+   * [[Assets]]
+       * [[IAsset]]
+       * [[Shader]]
 * [[Graphics2D]]
 * [[Graphics3D]]
 * [[IGameWindow]]
