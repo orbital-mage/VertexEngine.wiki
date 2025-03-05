@@ -1,7 +1,7 @@
 # GameWindow
 
 ## Definition
-<small>Namespace: [VertexEngine](VertexEngine)<small>
+<small>Namespace: [[VertexEngine]]<small>
 
 Represents the window containing the program, and organizes all game logic.
 
@@ -9,12 +9,12 @@ Represents the window containing the program, and organizes all game logic.
 
 Inheritence: Object → [NativeWindow](https://opentk.net/api/OpenTK.Windowing.Desktop.NativeWindow.html) → [OpenTK.Windowing.Desktop.GameWindow](https://opentk.net/api/OpenTK.Windowing.Desktop.GameWindow.html) → GamwWindow
 
-Implements: [IGameWindow](IGameWindow)
+Implements: [[IGameWindow]]
 
 ## Constructor
 |   |   |
 | - | - |
-| GameWindow(GameWindowSettings gameWindowSettings, NativeWindowSettings nativeWindowSettings) | Initializes a new instance of [GameWindow](GameWindow) with specific [GameWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.GameWindowSettings.html) and [NativeWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.NativeWindowSettings.html) |
+| GameWindow(GameWindowSettings gameWindowSettings, NativeWindowSettings nativeWindowSettings) | Initializes a new instance of [[GameWindow]] with specific [GameWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.GameWindowSettings.html) and [NativeWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.NativeWindowSettings.html) |
 
 ## Fields
 |   |   |
