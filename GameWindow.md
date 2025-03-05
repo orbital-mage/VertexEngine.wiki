@@ -1,0 +1,46 @@
+# GameWindow
+
+## Definition
+<small>Namespace: EngineTK<small>
+
+Represents the window containing the program, and organizes all game logic.
+
+`public abstract class GameWindow : OpenTK.Windowing.Desktop.GameWindow, IGameWindow`
+
+Inheritence: Object → [NativeWindow](https://opentk.net/api/OpenTK.Windowing.Desktop.NativeWindow.html) → [OpenTK.Windowing.Desktop.GameWindow](https://opentk.net/api/OpenTK.Windowing.Desktop.GameWindow.html) → GamwWindow
+
+Implements: [IGameWindow](IGameWindow)
+
+## Constructor
+|   |   |
+| - | - |
+| GameWindow(GameWindowSettings gameWindowSettings, NativeWindowSettings nativeWindowSettings) | Initializes a new instance of [GameWindow](GameWindow) with specific [GameWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.GameWindowSettings.html) and [NativeWindowSettings](https://opentk.net/api/OpenTK.Windowing.Desktop.NativeWindowSettings.html) |
+
+## Fields
+|   |   |
+| - | - |
+| [CurrentWindow](GameWindow/Fields#currentwindow) |The instance of the last [GameWindow](GameWindow) to call its' OnUpdateFrame method. |
+| [CurrentWindowSize](GameWindow/Fields#currentwindowsize) | The [ClientSize](GameWindow#clientsize) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
+| [CurrentRenderOptions](GameWindow/Fields#currentrenderoptions) | The [RenderOptions](GameWindow#renderoptions) of the [CurrentWindow](GameWindow#currentwindow). |
+| [CurrentKeyboardState](GameWindow/Fields#currentkeyboardstate) | The [KeyboardState](GameWindow#keyboardstate) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
+| [CurrentMouseState](GameWindow/Fields#currentmousestate) | The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
+
+## Properties
+|   |   |
+| - | - |
+| [Root](GameWindow/Properties#root) | Gets or sets the root element of the scene. |
+|[RenderOptions](GameWindow/Properties#renderoptions)|Gets the [RenderOptions](RenderOptions) of the current [Root](GameWindow/Properties#root)|
+|[BackgroundColor](GameWindow/Properties#backgroundcolor)|Gets or sets the color that clears the screen before every frame.|
+| [ClientSize](GameWindow/Properties#clientsize) | Gets or sets a [Vector2i](https://opentk.net/api/OpenTK.Mathematics.Vector2i.html) structure that contains the client size of this window. |
+| [KeyboardState](GameWindow/Properties#keyboardstate) | Gets the current state of the keyboard as of the last time the window processed events. |
+| [MouseState](GameWindow/Properties#mousestate) | Gets the current state of the mouse as of the last time the window processed events. |
+
+## Methods
+|   |   |
+| - | - |
+| [Run()](GameWindow/Methods#run) | Initialize the update thread (if using a multi-threaded context, and enter the game loop of the GameWindow). |
+| [OnLoad()](GameWindow/Methods#onload) | Run immediately after Run() is called. |
+| [OnDraw(FrameEventArgs args)](GameWindow/Methods#ondrawframeeventargs-args) | Run when the window is ready to draw the [TreeRenderer](TreeRenderer). |
+| [OnUpdateFrame(FrameEventArgs args)](GameWindow/Methods#onupdateframeframeeventargs-args) | Run when the window is ready to update. |
+| [OnResize(ResizeEventArgs e)](GameWindow/Methods#onresizeresizeeventargs-e) | Run when the window is resized. |
+| [Close()](GameWindow/Methods#close) | Closes this window. |
