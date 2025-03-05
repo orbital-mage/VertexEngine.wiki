@@ -19,11 +19,36 @@ Implements: [[IGameWindow]]
 ## Fields
 |   |   |
 | - | - |
-| [CurrentWindow](GameWindow/Fields#currentwindow) |The instance of the last [GameWindow](GameWindow) to call its' OnUpdateFrame method. |
-| [CurrentWindowSize](GameWindow/Fields#currentwindowsize) | The [ClientSize](GameWindow#clientsize) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
-| [CurrentRenderOptions](GameWindow/Fields#currentrenderoptions) | The [RenderOptions](GameWindow#renderoptions) of the [CurrentWindow](GameWindow#currentwindow). |
-| [CurrentKeyboardState](GameWindow/Fields#currentkeyboardstate) | The [KeyboardState](GameWindow#keyboardstate) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
-| [CurrentMouseState](GameWindow/Fields#currentmousestate) | The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow/Fields#currentwindow). |
+| [CurrentWindow](GameWindow#currentwindow) |The instance of the last [GameWindow](GameWindow) to call its' OnUpdateFrame method. |
+| [CurrentWindowSize](GameWindow#currentwindowsize) | The [ClientSize](GameWindow#clientsize) of the [CurrentWindow](GameWindow#currentwindow). |
+| [CurrentRenderOptions](GameWindow#currentrenderoptions) | The [RenderOptions](GameWindow#renderoptions) of the [CurrentWindow](GameWindow#currentwindow). |
+| [CurrentKeyboardState](GameWindow#currentkeyboardstate) | The [KeyboardState](GameWindow#keyboardstate) of the [CurrentWindow](GameWindow#currentwindow). |
+| [CurrentMouseState](GameWindow#currentmousestate) | The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow#currentwindow). |
+
+### CurrentWindow
+The instance of the last [GameWindow](GameWindow) to call its' OnUpdateFrame method.
+
+`public static IGameWindow CurrentWindow { get; }`
+
+### CurrentWindowSize
+The [ClientSize](GameWindow#clientsize) of the [CurrentWindow](GameWindow#currentwindow).
+
+`public static Vector2i CurrentWindowSize { get; }`
+
+### CurrentRenderOptions
+The [RenderOptions](GameWindow#renderoptions) of the [CurrentWindow](GameWindow#currentwindow).
+
+`public static Vector2i CurrentRenderOptions { get; }`
+
+### CurrentKeyboardState
+The [KeyboardState](GameWindow#keyboardstate) of the [CurrentWindow](GameWindow#currentwindow).
+
+`public static Vector2i CurrentKeyboardState { get; }`
+
+### CurrentMouseState
+The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow#currentwindow).
+
+`public static Vector2i CurrentMouseState { get; }`
 
 ## Properties
 |   |   |
