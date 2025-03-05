@@ -54,7 +54,7 @@ The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow#curren
 |   |   |
 | - | - |
 | [Root](GameWindow#root) | Gets or sets the root element of the scene. |
-|[RenderOptions](GameWindow#renderoptions)|Gets the [RenderOptions](RenderOptions) of the current [Root](GameWindow#root)|
+|[RenderOptions](GameWindow#renderoptions)|Gets the [[RenderOptions]] of the current [Root](GameWindow#root)|
 |[BackgroundColor](GameWindow#backgroundcolor)|Gets or sets the color that clears the screen before every frame.|
 | [ClientSize](GameWindow#clientsize) | Gets or sets a [Vector2i](https://opentk.net/api/OpenTK.Mathematics.Vector2i.html) structure that contains the client size of this window. |
 | [KeyboardState](GameWindow#keyboardstate) | Gets the current state of the keyboard as of the last time the window processed events. |
@@ -93,9 +93,58 @@ Gets the current state of the mouse as of the last time the window processed eve
 ## Methods
 |   |   |
 | - | - |
-| [Run()](GameWindow/Methods#run) | Initialize the update thread (if using a multi-threaded context, and enter the game loop of the GameWindow). |
-| [OnLoad()](GameWindow/Methods#onload) | Run immediately after Run() is called. |
-| [OnDraw(FrameEventArgs args)](GameWindow/Methods#ondrawframeeventargs-args) | Run when the window is ready to draw the [TreeRenderer](TreeRenderer). |
-| [OnUpdateFrame(FrameEventArgs args)](GameWindow/Methods#onupdateframeframeeventargs-args) | Run when the window is ready to update. |
-| [OnResize(ResizeEventArgs e)](GameWindow/Methods#onresizeresizeeventargs-e) | Run when the window is resized. |
-| [Close()](GameWindow/Methods#close) | Closes this window. |
+| [Run()](GameWindow#run) | Initialize the update thread (if using a multi-threaded context, and enter the game loop of the GameWindow). |
+| [OnLoad()](GameWindow#onload) | Run immediately after Run() is called. |
+| [OnDraw(FrameEventArgs args)](GameWindow#ondrawframeeventargs-args) | Run when the window is ready to draw the [[TreeRenderer]]. |
+| [OnUpdateFrame(FrameEventArgs args)](GameWindow#onupdateframeframeeventargs-args) | Run when the window is ready to update. |
+| [OnResize(ResizeEventArgs e)](GameWindow#onresizeresizeeventargs-e) | Run when the window is resized. |
+| [Close()](GameWindow#close) | Closes this window. |
+
+### Run()
+Initialize the update thread (if using a multi-threaded context, and enter the game loop of the GameWindow).
+
+`public virtual void Run()`
+
+### OnLoad()
+Run immediately after Run() is called.
+Override this method to handle any processes that should run at the beginning of the program.
+
+`protected virtual void OnLoad()`
+
+### OnDraw(FrameEventArgs args)
+Run when the window is ready to draw the [[TreeRenderer]].
+Override this method to handle any processes that should run every frame draw, or to change the default [[TreeRenderer]].
+
+`protected virtual void OnDraw(FrameEventArgs args)`
+
+##### Parameters:
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| [FrameEventArgs](https://opentk.net/api/OpenTK.Windowing.Common.FrameEventArgs.html) | args | The event arguments for this frame. |
+
+### OnUpdateFrame(FrameEventArgs args)
+Run when the window is ready to update. This is called before [OnDraw(FrameEventArgs)](GameWindow#ondrawframeeventargs-args).
+Override this method to handle any processes that should run every frame. This method represents the main game loop.
+
+`protected virtual void OnUpdateFrame(FrameEventArgs args)`
+
+##### Parameters:
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| [FrameEventArgs](https://opentk.net/api/OpenTK.Windowing.Common.FrameEventArgs.html) | args | The event arguments for this frame. |
+
+#### OnResize(ResizeEventArgs e)
+Run when the window is resized, and raises the [Resize](GameWindow#resize) event.
+Override this method to handle any processes that should run when the window is resized.
+
+`protected virtual void OnResize(ResizeEventArgs e)`
+
+##### Parameters:
+| Type | Name | Description |
+| ---- | ---- | ----------- |
+| [ResizeEventArgs](https://opentk.net/api/OpenTK.Windowing.Common.ResizeEventArgs.html) | e | A [ResizeEventArgs](https://opentk.net/api/OpenTK.Windowing.Common.ResizeEventArgs.html) that contains the event data. |
+
+#### Close()
+Closes this window.
+
+`public virtual void Close()`
