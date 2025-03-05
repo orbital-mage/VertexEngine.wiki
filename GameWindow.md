@@ -1,7 +1,7 @@
 # GameWindow
 
 ## Definition
-<small>Namespace: EngineTK<small>
+<small>Namespace: [VertexEngine](VertexEngine)<small>
 
 Represents the window containing the program, and organizes all game logic.
 
