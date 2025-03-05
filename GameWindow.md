@@ -53,12 +53,42 @@ The [MouseState](GameWindow#mousestate) of the [CurrentWindow](GameWindow#curren
 ## Properties
 |   |   |
 | - | - |
-| [Root](GameWindow/Properties#root) | Gets or sets the root element of the scene. |
-|[RenderOptions](GameWindow/Properties#renderoptions)|Gets the [RenderOptions](RenderOptions) of the current [Root](GameWindow/Properties#root)|
-|[BackgroundColor](GameWindow/Properties#backgroundcolor)|Gets or sets the color that clears the screen before every frame.|
-| [ClientSize](GameWindow/Properties#clientsize) | Gets or sets a [Vector2i](https://opentk.net/api/OpenTK.Mathematics.Vector2i.html) structure that contains the client size of this window. |
-| [KeyboardState](GameWindow/Properties#keyboardstate) | Gets the current state of the keyboard as of the last time the window processed events. |
-| [MouseState](GameWindow/Properties#mousestate) | Gets the current state of the mouse as of the last time the window processed events. |
+| [Root](GameWindow#root) | Gets or sets the root element of the scene. |
+|[RenderOptions](GameWindow#renderoptions)|Gets the [RenderOptions](RenderOptions) of the current [Root](GameWindow#root)|
+|[BackgroundColor](GameWindow#backgroundcolor)|Gets or sets the color that clears the screen before every frame.|
+| [ClientSize](GameWindow#clientsize) | Gets or sets a [Vector2i](https://opentk.net/api/OpenTK.Mathematics.Vector2i.html) structure that contains the client size of this window. |
+| [KeyboardState](GameWindow#keyboardstate) | Gets the current state of the keyboard as of the last time the window processed events. |
+| [MouseState](GameWindow#mousestate) | Gets the current state of the mouse as of the last time the window processed events. |
+
+### Root
+Gets or sets the root element of the scene.
+
+`public IElement Root { get; set; }`
+
+### RenderOptions
+Gets the [[RenderOptions]] of the current [Root](GameWindow#Root)
+
+`public RenderOptions RenderOptions { get; }`
+
+### BackgroundColor
+Gets or sets the color that clears the screen before every frame.
+
+`public Vector4? BackgroundColor { set; get; }`
+
+### ClientSize
+Gets or sets a [Vector2i](https://opentk.net/api/OpenTK.Mathematics.Vector2i.html) structure that contains the client size of this window.
+
+`public Vector2i ClientSize { get; set; }`
+
+### KeyboardState
+Gets the current state of the keyboard as of the last time the window processed events.
+
+`public KeyboardState KeyboardState { get; }`
+
+### MouseState
+Gets the current state of the mouse as of the last time the window processed events.
+
+`public MouseState MouseState { get; }`
 
 ## Methods
 |   |   |
