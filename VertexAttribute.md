@@ -1,9 +1,9 @@
-# Shader 
+# VertexAttribute 
 
 ## Definition
 <small>Namespace: [VertexEngine.Common.Assets.Mesh](Mesh)<small>
 
-Represents a part of a single vertex in a vertex array.
+Represents a part of a single vertex in a vertex array, as well as a corresponding shader attribute.
 
 `public record struct VertexAttribute`
 
