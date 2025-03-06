@@ -21,6 +21,19 @@ Creates a new VertexAtrribute with a specified [Name](VertexAttribute#name), and
 ### VertexAttribute(string name, VertexAttribPointerType type, int length, bool normalized)
 Creates a new VertexAtrribute with [Name](VertexAttribute#name), [Type](VertexAttribute#type), [Length](VertexAttribute#length), and [Normalized](VertexAttribute#normalized) properties.
 
+### Fields
+|   |   |
+| - | - |
+| [Position3D](VertexAttribute#position3d) | |
+| [TextureCoordinates2D](VertexAttribute#texturecoordinates2d) | |
+| [Normals3D](VertexAttribute#normals3d) | |
+
+### Position3D
+
+### TextureCoordinates2D
+
+### Normals3D
+
 ## Properties
 |   |   |
 | - | - |
