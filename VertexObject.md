@@ -189,6 +189,6 @@ Bind the VertexObject buffers as part of the rendering state.
 | Dictionary<Type, [[IAsset]]> | currentAssets | A dictionary containing the currently used assets. |
 
 ### Draw()
-Render the currently bound vertex object with this objects' vertex count or indices.
+Render the currently bound vertex object with this objects' vertex count or indices. Uses the GL.DrawElements() method if this objects ha an index array, or GL.DrawArrays() otherwise.
 
 `public void Draw()`
