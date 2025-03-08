@@ -1,11 +1,13 @@
 # Shader 
 
 ## Definition
-<small>Namespace: [VertexEngine.Common.Assets](Assets)<small>
+<sup>Namespace: [VertexEngine.Common.Assets](Assets)</sup>
 
 Represents a compiled shader program.
 
-`public class Shader : IAsset`
+```csharp
+public class Shader : IAsset
+```
 
 Inheritance: Object → Shader
 
