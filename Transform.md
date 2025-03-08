@@ -47,7 +47,7 @@ public void Use(Dictionary<Type, IAsset> currentAssets)
 ## Events
 |   |   |
 | - | - |
-| TransformChanged | Occurs whenever the transformation matrix changes. |
+| [TransformChanged](Transform#transformchanged) | Occurs whenever the transformation matrix changes. |
 
 ### TransformChanged
 Occurs whenever the transformation matrix changes.
