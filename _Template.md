@@ -43,6 +43,8 @@ definition
 ### Field
 Represents a value
 
+Type: [object](Object)
+
 ```csharp
 definition
 ```
@@ -54,6 +56,8 @@ definition
 
 ### Property
 Gets or sets a field.
+
+Type: [object](Object)
 
 ```csharp
 definition
@@ -87,3 +91,13 @@ definition
 | Exception | The operation failed |
 
 ## Events
+|   |   |
+| - | - |
+| [Event](Page#event) | Occurs at specific times. |
+
+### Event
+Occurs at specific times.
+
+```csharp
+definition
+```
